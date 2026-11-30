@@ -1,6 +1,8 @@
 package org.polyfrost.oneconfig.internal.ui.shell
 
 import org.polyfrost.oneconfig.api.hud.v1.HudManager
+import org.polyfrost.oneconfig.api.ui.v1.InternalOneConfigUiApi
+import org.polyfrost.oneconfig.api.ui.v1.components.SearchShortcut
 import org.polyfrost.oneconfig.internal.ui.hud.screens.HudDesignSession
 import org.polyfrost.oneconfig.internal.ui.keybind.KeybindRecordingBus
 
@@ -21,11 +23,13 @@ object ShellState {
             ShellController.shared.search.update(value)
         }
 
+    @OptIn(InternalOneConfigUiApi::class)
     @JvmStatic
     fun handleSearchKeybind(pressed: Boolean): Boolean {
         if (KeybindRecordingBus.isRecording) return false
         if (HudDesignSession.handleSearch(pressed)) return true
-        if (!pressed || !HudManager.isConfigUiOpen) return false
+        if (!pressed) return false
+        if (!HudManager.isConfigUiOpen) return SearchShortcut.dispatch()
         ShellController.shared.search.requestFocus(SearchFocus.SelectAll)
         return true
     }

@@ -113,7 +113,7 @@
   "oneconfig.preferences.animate_search_results.description": "Fades, scales and slides search results into place as they appear. Experimental.",
 
   "oneconfig.preferences.search_keybind.title": "Filter Keybind",
-  "oneconfig.preferences.search_keybind.description": "Focuses the filter field in the OneConfig menu and the search in the HUD editor.",
+  "oneconfig.preferences.search_keybind.description": "Focuses the filter field in the OneConfig menu, the search in the HUD editor, and search bars in other mods' screens.",
   "oneconfig.preferences.palette_keybind.title": "Search Everything Keybind",
   "oneconfig.preferences.palette_keybind.description": "Opens the search box that finds mods, settings, keybinds and pages from anywhere in the OneConfig menu.",
 

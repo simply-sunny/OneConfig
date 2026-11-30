@@ -1511,6 +1511,10 @@ public final class org/polyfrost/oneconfig/api/ui/v1/components/SearchFieldKt {
 	public static final fun SearchField (Ljava/lang/String;Lkotlin/jvm/functions/Function1;Landroidx/compose/ui/Modifier;Ljava/lang/String;Lkotlin/jvm/functions/Function0;ZLorg/polyfrost/oneconfig/api/ui/v1/components/ControlSize;ZLandroidx/compose/ui/focus/FocusRequester;Landroidx/compose/foundation/interaction/MutableInteractionSource;Lkotlin/jvm/functions/Function0;ZLandroidx/compose/runtime/Composer;III)V
 }
 
+public final class org/polyfrost/oneconfig/api/ui/v1/components/SearchShortcutKt {
+	public static final fun SearchShortcutFocuses (Landroidx/compose/ui/focus/FocusRequester;Landroidx/compose/runtime/Composer;I)V
+}
+
 public final class org/polyfrost/oneconfig/api/ui/v1/components/SectionHeaderDefaults {
 	public static final field $stable I
 	public static final field INSTANCE Lorg/polyfrost/oneconfig/api/ui/v1/components/SectionHeaderDefaults;
